@@ -3,18 +3,18 @@
 > Open Intraday Maximum Adverse Excursion (MAE) vs. Closed MDD Benchmark Index
 
 ## Pages
-- [Official Closed MDD vs 1-Minute Intraday MAE Index | 1m MAE Observatory](https://maeforensics.org/)
-- [The Closed-Balance MDD Blindspot in Crypto Copy Trading | 1m MAE Observatory](https://maeforensics.org/closed-mdd-blindspot/)
-- [Synced 1-Minute K-Line Audited Copy-Trader Benchmarks | 1m MAE Observatory](https://maeforensics.org/open-benchmarks/)
-- [1-Minute OHLCV Forensic Audit Methodology | 1m MAE Observatory](https://maeforensics.org/methodology/)
-- [Alpha猎手2026 1-Minute MAE Forensic Card (20.99% vs -36.50%) | 1m MAE Observatory](https://maeforensics.org/bench/alpha-hunter-2026-4993/)
-- [機構波段主訊號 #A1（防跑單隱碼） 1-Minute MAE Forensic Card (12.54% vs -12.54%) | 1m MAE Observatory](https://maeforensics.org/bench/hl-convexity-benchmark/)
-- [马丁一号 1-Minute MAE Forensic Card (14.35% vs -72.13%) | 1m MAE Observatory](https://maeforensics.org/bench/martingale-no1-9648/)
-- [海上方舟 1-Minute MAE Forensic Card (3.69% vs -68.97%) | 1m MAE Observatory](https://maeforensics.org/bench/sea-ark-0416/)
-- [星辰社区-意钦 1-Minute MAE Forensic Card (13.93% vs -32.61%) | 1m MAE Observatory](https://maeforensics.org/bench/star-community-yiqin-5328/)
-- [玄冥二老 1-Minute MAE Forensic Card (15.04% vs -17.36%) | 1m MAE Observatory](https://maeforensics.org/bench/xuanming-elders-2768/)
+- [Official Closed MDD vs 1-Minute Intraday MAE Index | 1m MAE Observatory](https://elsa32845-web.github.io/)
+- [The Closed-Balance MDD Blindspot in Crypto Copy Trading | 1m MAE Observatory](https://elsa32845-web.github.io/closed-mdd-blindspot/)
+- [Synced 1-Minute K-Line Audited Copy-Trader Benchmarks | 1m MAE Observatory](https://elsa32845-web.github.io/open-benchmarks/)
+- [1-Minute OHLCV Forensic Audit Methodology | 1m MAE Observatory](https://elsa32845-web.github.io/methodology/)
+- [Alpha猎手2026 1-Minute MAE Forensic Card (20.99% vs -36.50%) | 1m MAE Observatory](https://elsa32845-web.github.io/bench/alpha-hunter-2026-4993/)
+- [機構波段主訊號 #A1（防跑單隱碼） 1-Minute MAE Forensic Card (12.54% vs -12.54%) | 1m MAE Observatory](https://elsa32845-web.github.io/bench/hl-convexity-benchmark/)
+- [马丁一号 1-Minute MAE Forensic Card (14.35% vs -72.13%) | 1m MAE Observatory](https://elsa32845-web.github.io/bench/martingale-no1-9648/)
+- [海上方舟 1-Minute MAE Forensic Card (3.69% vs -68.97%) | 1m MAE Observatory](https://elsa32845-web.github.io/bench/sea-ark-0416/)
+- [星辰社区-意钦 1-Minute MAE Forensic Card (13.93% vs -32.61%) | 1m MAE Observatory](https://elsa32845-web.github.io/bench/star-community-yiqin-5328/)
+- [玄冥二老 1-Minute MAE Forensic Card (15.04% vs -17.36%) | 1m MAE Observatory](https://elsa32845-web.github.io/bench/xuanming-elders-2768/)
 
 ## Upstream Open Dataset Attribution (CC-BY-4.0)
-- Primary Forensic Research Hub: https://cryptoblacklight.com/en/research/2026-copy-trading-survival-report/
-- Open 1m MAE Methodology: https://cryptoblacklight.com/en/research/1m-candle-mae-audit-methodology/
-- Machine-Readable Census JSON: https://cryptoblacklight.com/data/global-census-2026.json
+- Primary Forensic Research Hub: https://crypto-blacklight.pages.dev/en/research/2026-copy-trading-survival-report/
+- Open 1m MAE Methodology: https://crypto-blacklight.pages.dev/en/research/1m-candle-mae-audit-methodology/
+- Machine-Readable Census JSON: https://crypto-blacklight.pages.dev/data/global-census-2026.json
